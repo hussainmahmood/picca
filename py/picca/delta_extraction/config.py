@@ -30,7 +30,7 @@ accepted_corrections_options = [
     "num corrections", "type {int}", "module name {int}"
 ]
 accepted_data_options = ["type", "module name"]
-accepted_expected_flux_options = ["type", "module name"]
+accepted_expected_flux_options = ["type", "module name", "undefined"]
 accepted_general_options = [
     "overwrite", "logging level console", "logging level file", "log",
     "out dir", "num processors"
